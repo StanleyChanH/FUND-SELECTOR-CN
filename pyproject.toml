@@ -45,3 +45,9 @@ packages = ["src"]
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+# CI 只拦截语法错误与未定义名称；完整规则集留待后续统一格式化后再收紧
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.ruff]
+exclude = [".fund_cache", "web"]
