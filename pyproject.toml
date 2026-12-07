@@ -3,7 +3,7 @@ name = "fund-selector-cn"
 version = "2.0.0"
 description = "交互式公募基金量化分析平台：自定义 SQL 数据源 + 本地数据落地 + Tushare 下载通道"
 authors = [
-    {name = "hajimi", email = "hajimi@example.com"}
+    {name = "StanleyChanH", email = "34874348+StanleyChanH@users.noreply.github.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.12"
